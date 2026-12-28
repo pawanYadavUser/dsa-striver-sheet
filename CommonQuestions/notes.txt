@@ -2,11 +2,11 @@ Absolutely. Here is the Priority 1 + Priority 2 only list. I’d focus on these 
 
 🔴 Priority 1 — Must Do
 Arrays / HashMap / HashSet
-Two Sum
-Contains Duplicate
-Valid Anagram
-Group Anagrams
-Longest Consecutive Sequence
+Two Sum - done
+Contains Duplicate - done
+Valid Anagram - done
+Group Anagrams - done
+Longest Consecutive Sequence - done
 Top K Frequent Elements
 Best Time to Buy and Sell Stock
 Maximum Subarray
