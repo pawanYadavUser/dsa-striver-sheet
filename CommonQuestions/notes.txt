@@ -8,11 +8,12 @@ Valid Anagram - done
 Group Anagrams - done
 Longest Consecutive Sequence - done
 Top K Frequent Elements - done
-Best Time to Buy and Sell Stock
+Best Time to Buy and Sell Stock - done
 Maximum Subarray
 Product of Array Except Self
 Move Zeroes
 Majority Element
+------------------------------first 7
 Find the Missing Number
 Find All Duplicates in an Array
 Intersection of Two Arrays
