@@ -1,1 +1,117 @@
-#
+
+This is one of the most important questions in DSA preparation. Many people learn DP problems individually but struggle to identify when a new problem requires Dynamic Programming.
+
+Let's build a thought process that you can apply during interviews.
+1. First understand what Dynamic Programming actually means
+
+Dynamic Programming is a technique where:
+
+1. We break a problem into smaller subproblems.
+2. These subproblems overlap (we need their results repeatedly).
+3. We store previously calculated results to avoid recomputing them.
+There are two fundamental properties:
+- Overlapping subproblems
+- Optimal substructure
+Let's understand these.
+
+2. When should you suspect DP?
+Look for these patterns in a problem statement.
+Pattern 1
+Maximum / Minimum optimization
+
+Questions asking:
+- Maximum profit?
+- Minimum cost?
+- Maximum sum?
+- Minimum number of operations?
+These can indicate DP, but greedy can also solve some of them.
+
+Pattern 2
+Number of ways
+Questions asking:
+- How many ways can we reach the destination?
+- How many combinations exist?
+- How many ways can we partition an array?
+Strong DP signal.
+
+Pattern 3
+Choices at every step
+Questions where you repeatedly choose between options:
+- Include or exclude an element.
+- Buy or skip.
+- Take or don't take.
+- Move left or move right.
+If these choices lead to repeated subproblems, DP is a strong candidate.
+
+Pattern 4
+State depends on previous decisions
+For example:
+- Current maximum profit depends on previous profit.
+- Current minimum cost depends on previous minimum cost.
+- Current position depends on previous positions.
+
+3. The most important technique: Think about states
+Whenever you encounter a potential DP problem, ask yourself:
+What information do I need to remember from previous steps to solve the current step?
+This information is called a DP state.
+
+Let's revisit your stock problem.
+Input:
+prices = [7, 1, 5, 3, 6, 4];
+At every day, we need to know:
+- What is the minimum buying price so far?
+- What is the maximum profit so far?
+We can define:
+dp[i] = maximum profit possible until day i
+
+Then:
+dp[i] = max(dp[i-1], prices[i]-minPrice)
+
+See what happened?
+We identified the current state using previously calculated information.
+That's DP thinking.
+
+
+4. Let's differentiate DP from Greedy
+This is where many candidates get confused.
+Both DP and Greedy can solve optimization problems.
+
+The difference is in how they make decisions.
+Greedy
+Make the best local choice
+Choose what looks best now, knowing that this choice must lead to a globally optimal answer.
+
+Dynamic Programming
+Compare possible choices
+Calculate the best result for smaller states and reuse those results to solve larger states.
+
+For example:
+Problem	Common approach
+Best Time to Buy and Sell Stock	Greedy / One-pass
+Climbing Stairs	DP
+House Robber	DP
+Coin Change	DP
+0/1 Knapsack	DP
+Maximum Subarray	Kadane's / DP
+Longest Increasing Subsequence	DP / Binary Search
+Important: Just because a problem asks for maximum or minimum doesn't automatically mean DP.
+
+5. Learn to recognize these 5 major DP patterns
+1D DP - One-dimensional state, usually based on previous indices.
+Examples: Climbing Stairs, House Robber, Min Cost Climbing Stairs.
+
+2D DP: State depends on two dimensions, often row/column or two indices.
+Examples: Unique Paths, Longest Common Subsequence.
+
+Knapsack DP
+Choosing items under a capacity or target constraint.
+Examples: 0/1 Knapsack, Partition Equal Subset Sum, Coin Change.
+
+Subsequence DP
+Find optimal subsequences or compare sequences.
+Examples: LIS, LCS, Edit Distance.
+
+DP on Trees
+Calculate answers by combining results from child nodes.
+Examples: House Robber III, Binary Tree Maximum Path Sum.
+
